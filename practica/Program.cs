@@ -4,12 +4,12 @@ class Program {
         double saldo = 1000;
         string opcion = "";
         while (opcion != "4") {
-            Console.WriteLine("--- MI CAJERO ---");
-            Console.WriteLine("1. Ver saldo\n2. Depositar\n3. Retirar\n4. Salir");
-            Console.Write("Elige una opcion: ");
+            Console.WriteLine("1. Saldo | 2. Deposito | 3. Retiro | 4. Salir");
             opcion = Console.ReadLine() ?? "";
-            if (opcion == "1") {
-                Console.WriteLine("Tu saldo es: " + saldo);
+            if (opcion == "1") { Console.WriteLine("Saldo: " + saldo); }
+            else if (opcion == "2") {
+                Console.Write("Monto: ");
+                saldo += double.Parse(Console.ReadLine() ?? "1");
             }
         }
     }
