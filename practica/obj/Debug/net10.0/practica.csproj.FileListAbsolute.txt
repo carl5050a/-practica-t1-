@@ -1,0 +1,14 @@
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\bin\Debug\net10.0\practica.exe
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\bin\Debug\net10.0\practica.deps.json
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\bin\Debug\net10.0\practica.runtimeconfig.json
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\bin\Debug\net10.0\practica.dll
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\bin\Debug\net10.0\practica.pdb
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\practica.GeneratedMSBuildEditorConfig.editorconfig
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\practica.AssemblyInfoInputs.cache
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\practica.AssemblyInfo.cs
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\practica.csproj.CoreCompileInputs.cache
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\practica.dll
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\refint\practica.dll
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\practica.pdb
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\practica.genruntimeconfig.cache
+C:\FUNDAMENTOS DE ALGORITMO\C#\practica\obj\Debug\net10.0\ref\practica.dll
